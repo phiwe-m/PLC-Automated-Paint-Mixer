@@ -8,6 +8,10 @@ The system dispenses predetermined quantities of two base colors and subsequentl
 
 [View the full technical report (PDF)](documentation/paint-mixer-report.pdf)
 
+## Project Demonstration
+
+[Watch the automated paint mixer in operation (MP4)](paint-mixer-demo.mp4)
+
 ## Hardware Components
 
 | Component | Specification |
