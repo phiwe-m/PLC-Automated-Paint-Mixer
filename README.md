@@ -6,6 +6,8 @@ Designed and implemented a PLC-based automated paint mixing and dispensing syste
 
 The system dispenses predetermined quantities of two base colors and subsequently mixes them using a motor-driven paddle to produce a selected shade.
 
+[View the full technical report (PDF)](documentation/paint-mixer-report.pdf)
+
 ## Hardware Components
 
 | Component | Specification |
@@ -37,6 +39,17 @@ The system consists of four primary subsystems:
 - Incorporated container-detection feedback into the control system.
 - Selected electrical components based on system voltage and current requirements.
 
+### Electrical schematic
+
+![Electrical schematic](images/electrical-schematic.png)
+
+<details>
+<summary>Power distribution diagram</summary>
+
+![Power distribution](images/power-distribution.png)
+
+</details>
+
 ## PLC Programming
 
 Developed ladder logic to coordinate the automated dispensing and mixing process.
@@ -50,6 +63,40 @@ The programmed sequence includes:
 5. The system completes the mixing cycle and resets for subsequent operation.
 
 Stop and reset functionality was incorporated to interrupt operation and return the system to its initial state.
+
+<details>
+<summary>PLC ladder logic and container detection</summary>
+
+**Container detection**
+
+![Container detection](images/container-detection.png)
+
+**Pump control**
+
+![Pump ladder logic](images/pump-ladder-logic.png)
+
+**Mixer control**
+
+![Mixer ladder logic](images/mixer-ladder-logic.png)
+
+**Cycle completion**
+
+![Completion logic](images/completion-logic.png)
+
+</details>
+
+### HMI Integration
+
+<details>
+<summary>HMI programming, button configuration and tag database</summary>
+
+![HMI programming](images/hmi-programming.png)
+
+![HMI button configuration](images/hmi-button-configuration.png)
+
+![HMI tag database](images/hmi-tag-database.png)
+
+</details>
 
 ## Paint Recipe Calculations
 
@@ -68,6 +115,12 @@ These values represent theoretical dispensing quantities. Actual volumes require
 ## Mechanical Integration
 
 Collaborated on the development of a custom 3D-printed mixing paddle and integrated the pumps, reservoirs, motor, and supporting mechanical structure with the electrical control system.
+
+### Mechanical design
+
+![Mixing paddle CAD](images/paddle-cad.png)
+
+![Mixing support](images/mixing-support.png)
 
 ## Testing and Troubleshooting
 
@@ -101,3 +154,8 @@ These challenges highlighted the importance of mechanical reliability, electrica
 - Hardware troubleshooting
 - Electromechanical system integration
 - Rapid prototyping
+
+## Project Documentation
+
+- [Full technical report (PDF)](documentation/paint-mixer-report.pdf)
+- [Technical images and diagrams](images/)
